@@ -1,0 +1,12 @@
+.perroFotoContenedor{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+}
+.oculta{
+    background-color: #f2f2f2;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+}

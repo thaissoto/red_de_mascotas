@@ -1,0 +1,61 @@
+.estadisticas{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    color: #fff;
+    h2{
+        font-size: 24px;
+        color: #333;
+    }
+
+}
+
+.estadistica{
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    h3{
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #555;
+    }
+    p{
+        font-size: 36px;
+        font-weight: bold;
+        color: #000;
+    }
+}
+.infoUsuarios,.infoMascotas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    h2{
+        font-size: 24px;
+        color: #333;
+        margin-bottom: 10px;
+    }
+    ul{
+        list-style-type: none;
+        padding: 0;
+        li{
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+    }
+    background-color: #f0f0f0;
+    color: #000;
+    
+    
+    
+    
+    
+    
+}

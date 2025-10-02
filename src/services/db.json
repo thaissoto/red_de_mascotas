@@ -1,0 +1,79 @@
+{
+  "usuarios": [
+    {
+      "id": "05b0",
+      "nombreCompleto": "Sophie Jimenez Soto",
+      "email": "911",
+      "usuario": "Sophiebb2026",
+      "contraseña": "123",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "2450",
+      "nombreCompleto": "leandro jimenez camacho",
+      "email": "leojic@gmail.com",
+      "usuario": "leojic",
+      "contraseña": "1234",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "0",
+      "nombreCompleto": "admin",
+      "email": "admin",
+      "usuario": "admin",
+      "contraseña": "admin",
+      "tipoUsuario": "admin"
+    }
+  ],
+  "mascotas": [
+    {
+      "id": "de67",
+      "nombreReporte": "Sophie Jimenez Soto",
+      "idReporte": "05b0",
+      "nombrePerro": "Chanel",
+      "edadPerro": "1 año",
+      "descripcion": "Perro sin pelo blanco con manchas negras",
+      "estado": "encontrado",
+      "imgReporte": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOKmZUSnMVzpyfO4Lqa22rMXGlXLRAtUsAMQ&s"
+    },
+    {
+      "id": "4765",
+      "nombreReporte": "Sophie Jimenez Soto",
+      "idReporte": "05b0",
+      "nombrePerro": "lucas",
+      "edadPerro": "6",
+      "descripcion": "cafe",
+      "estado": "adopcion",
+      "provincia": "Puntarenas",
+      "canton": "Quepos",
+      "distrito": "Naranjito",
+      "imgReporte": "https://eq2imhfmrcc.exactdn.com/wp-content/uploads/2016/08/golden-retriever.jpg?strip=all&lossy=1&ssl=1"
+    },
+    {
+      "id": "e4df",
+      "nombreReporte": "Sophie Jimenez Soto",
+      "idReporte": "05b0",
+      "nombrePerro": "juana la cubana",
+      "edadPerro": "7",
+      "descripcion": "negra",
+      "estado": "encontrado",
+      "provincia": "Alajuela",
+      "canton": "Guatuso",
+      "distrito": "Cote",
+      "imgReporte": "https://www.univision.com/api/image/x/us/estilo-de-vida/asi-se-vive-mejor-hogar/razas-de-perros-rottweiler"
+    },
+    {
+      "id": "00dc",
+      "nombreReporte": "leandro jimenez camacho",
+      "idReporte": "2450",
+      "nombrePerro": "mario ",
+      "edadPerro": "6",
+      "descripcion": "multicolor",
+      "estado": "perdido",
+      "provincia": "Alajuela",
+      "canton": "Upala",
+      "distrito": "Dos Rios",
+      "imgReporte": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/250px-Cat_November_2010-1a.jpg"
+    }
+  ]
+}

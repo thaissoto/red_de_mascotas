@@ -1,0 +1,51 @@
+.cont-subir{
+    width: 50%;
+    margin: 0 auto;
+    background-color: #cccccc8e;
+    padding: 20px;
+}
+
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.7);
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+}
+
+input:focus, select:focus {
+  outline: none;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 0 8px rgba(255,145,77,0.6);
+}
+
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: rgba(255, 145, 77, 0.9);
+  border: none;
+  border-radius: 15px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: rgba(255, 94, 98, 0.95);
+  transform: scale(1.05);
+}
+
+
+input::placeholder {
+  color: #666;
+  font-style: italic;
+}

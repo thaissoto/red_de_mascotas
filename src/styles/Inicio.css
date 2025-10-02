@@ -1,0 +1,10 @@
+body{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url("../src/imgs/fondopaginicioregistro.png");
+    background-color: #a9d9f7;
+}
+.cont-pag-inicio{
+    position: relative;
+    bottom: 14d0px;
+}

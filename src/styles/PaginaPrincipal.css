@@ -1,0 +1,48 @@
+
+.btn-publicar {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-publicar button {
+  background-color: #ff914d;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.inicio-container{
+  text-align: center;
+  width: 600px
+}
+.btn-publicar button:hover {
+  background-color: #ff6f20;
+}
+.buscador{
+  margin-top: 20px;
+}
+.nav-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.nav-buttons button {
+  background-color: #4cafef;
+  color: white;
+  font-size: 1rem;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nav-buttons button:hover {
+  background-color: #2196f3;
+}
+
